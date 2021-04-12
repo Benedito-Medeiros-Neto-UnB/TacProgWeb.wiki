@@ -9,14 +9,16 @@ Benedito Medeiros Neto <medeiros@filosofiacienciaarte.org>
 Este projeto foi desenvolvido em 2020, para a disciplina...
 
 ### Prints do projeto
+<imagem>
 
 ## Instalação do projeto
 
 ### Dependencias
-Python 3.x
+* Python 3.x
 
 ### Clonar repositório
-git clone ...
+`git clone ...`
 
 ### Configuração
-Definir o usuário administrador...
+* Definir o usuário administrador.
+* ...

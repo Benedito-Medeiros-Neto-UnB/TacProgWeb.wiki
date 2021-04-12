@@ -3,7 +3,7 @@ Crie aqui uma nova página para o seu projeto da seguinte forma:
 # Título do projeto
 
 ## Participantes
-Benedito Medeiros Neto <medeiros@filosofiacienciaarte.org>
+Benedito Medeiros Neto - https://github.com/bmedeirosneto
 
 ## Descrição do Projeto
 Este projeto foi desenvolvido em 2020, para a disciplina...
